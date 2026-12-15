@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en" class=""><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><link rel="stylesheet" href="raw.css"><link rel="stylesheet" href="archive.css"><script src="archive.js" defer></script></head><body><h1>Salim Mohamed</h1>
+    <h2>Web Dev Concepts</h2>
+
+
+    <p>
+        A <strong>designated home page</strong> is the default page that a user sees whenever they access the root <strong>URL</strong>, like www.oregonstate.edu. Different servers and languages may use different synonyms for it like default, index, etc., as well
+        as different file types like <strong>.html</strong>, <strong>.js</strong>, etc.
+    </p>
+
+
+    <p>
+        When you use the browser's <strong>Web Dev/Inspector Network tab</strong>, you can see the browser making requests to the server it is trying to contact. When viewing from the server,
+        it adds a favicon.ico for the Oregon State logo and separate .js files. There is also latency, with the timeline showing when everything loaded, unlike the local file, which loads instantly.
+    </p>
+
+
+    <p>
+        The <strong>favicon.ico</strong> returns a <strong>status 200</strong> because the server can find the file and serve it to the user correctly. The <strong>main.css</strong> and the <strong>main.js</strong> have a <strong>status 404</strong> or <strong>400</strong> because
+        the files do not exist in the path the server expected them to.
+    </p>
+
+
+    <p>
+        My web server URL is https://web.engr.oregonstate.edu/~mohamsal/a1-mohamsal/. The <strong>scheme</strong> is the protocol to access the web server, in this case, <strong>https</strong>. The subdomain is <strong>web</strong>, which is the web service that
+        the engineering program provides. The host domain is <strong>engr.oregonstate.edu</strong>, which is the engineering department at Oregon State. The resource path begins with <strong>~mohamsal</strong>, which is my specific directory, followed by
+        <strong>a1-mohamsal</strong> for the folder where the assignment is stored, and lastly, it points to the designated home page, <strong>index.html</strong>.
+    </p></body></html>

@@ -1,0 +1,158 @@
+body,
+button,
+summary,
+input,
+a,
+h1,
+h2,
+h3,
+h4,
+li,
+span,
+div,
+p,
+strong,
+small,
+code {
+  text-transform: lowercase;
+}
+.dots {
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  background: none !important;
+}
+.dots canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+html {
+  scroll-padding-top: 24px;
+}
+body:has(> .dots) > div:nth-child(2) {
+  background-color: transparent;
+}
+[data-dock][data-dock] {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 8px;
+  height: 58px;
+  box-sizing: border-box;
+  border-radius: 40px;
+  border: 1px solid #00000013;
+  box-shadow:
+    0 3px 18px -4px #0002,
+    0 1px 3px #00000008;
+  backdrop-filter: blur(22px);
+  background: rgba(255, 255, 255, 0.89);
+  margin-inline: auto;
+  overflow: visible;
+  position: relative;
+}
+[data-dock] > a {
+  display: flex;
+  align-items: flex-end;
+  flex: none;
+  outline-offset: 4px;
+  border-radius: 50%;
+}
+[data-dock] > div:empty {
+  background: #80808036;
+  height: 27px;
+  width: 1px;
+  align-self: center;
+  margin: 0;
+}
+[data-dock] [data-item] {
+  --diameter: 40px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: var(--diameter);
+  height: var(--diameter);
+  border: 1px solid #00000016;
+  border-radius: 50%;
+  position: relative;
+  overflow: visible;
+  transition:
+    width 0.145s ease-out,
+    height 0.145s ease-out,
+    background-color 0.15s,
+    color 0.15s;
+  color: #606065;
+  background: #fff;
+}
+[data-dock] [data-item] svg {
+  width: calc(var(--diameter) * 0.49);
+  height: calc(var(--diameter) * 0.49);
+  max-width: none;
+  max-height: none;
+  transition:
+    width 0.145s ease-out,
+    height 0.145s ease-out;
+}
+[data-dock] [data-theme] {
+  border-radius: 50%;
+  height: 100%;
+  width: 100%;
+  cursor: pointer;
+}
+[data-dock] [data-item]:hover {
+  background: #f5f5f5;
+  color: #151515;
+}
+.dark [data-dock] {
+  background: #141414e6;
+  border-color: #fff2;
+}
+.dark [data-dock] [data-item] {
+  background: #090909;
+  border-color: #fff2;
+  color: #b4b4b4;
+}
+.dark [data-dock] [data-item]:hover {
+  color: #fff;
+  background: #222;
+}
+[data-dock] [data-item]::after {
+  content: attr(data-tip);
+  z-index: 1;
+  position: absolute;
+  bottom: calc(100% + 12px);
+  left: 50%;
+  transform: translate(-50%, 4px);
+  opacity: 0;
+  pointer-events: none;
+  background: #191919;
+  color: white;
+  border-radius: 10px;
+  font:
+    500 13px/1.4 SourceSans,
+    system-ui,
+    sans-serif;
+  padding: 7px 14px;
+  transition:
+    opacity 0.14s,
+    transform 0.14s;
+}
+[data-dock] [data-item]:is(:hover, :focus-within)::after,
+[data-dock] > a:focus-visible [data-item]::after {
+  transform: translate(-50%, 0);
+  opacity: 1;
+}
+[data-expand] {
+  width: 100%;
+  display: block;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+[data-dock] [data-item]::after {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  width: max-content;
+}
