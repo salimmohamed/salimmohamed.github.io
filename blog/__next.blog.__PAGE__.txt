@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[16575,["/_next/static/chunks/bad9146cdac6d814.js","/_next/static/chunks/673263bab38191fd.js","/_next/static/chunks/260d42081edfba1e.js","/_next/static/chunks/4f17479eb3b56a2e.js"],"PostArticle"]
+3:I[16575,["/_next/static/chunks/bad9146cdac6d814.js","/_next/static/chunks/673263bab38191fd.js","/_next/static/chunks/260d42081edfba1e.js","/_next/static/chunks/4f17479eb3b56a2e.js"],"PostRow"]
+4:I[2718,["/_next/static/chunks/483a12865e0bba97.js","/_next/static/chunks/1d3be43a6dda29b7.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+0:{"buildId":"GYc3sT6fN6Voop79ehJvP","rsc":["$","$1","c",{"children":[["$","$L2",null,{"labelledBy":"blog-title","children":[["$","h1",null,{"id":"blog-title","className":"index","children":"blogs"}],[["$","$L3","argus",{"slug":"argus","title":"Prediction Markets Have No SEC. So I Built One.","detail":"Jan 22, 2026"}],["$","$L3","Updates",{"slug":"Updates","title":"Discipline Over Willpower","detail":"Sep 22, 2025"}],["$","$L3","Dedication",{"slug":"Dedication","title":"Commitment and Dedication","detail":"Jul 10, 2025"}],["$","$L3","HelloWorld",{"slug":"HelloWorld","title":"Hello World!","detail":"May 30, 2025"}]]]}],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"loading":null,"isPartial":false}
+6:null

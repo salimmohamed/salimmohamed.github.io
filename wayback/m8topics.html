@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang="en" class=""><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><link rel="stylesheet" href="m8.css"><link rel="stylesheet" href="archive.css"><script src="archive.js" defer></script></head><body>
+      <header>
+        <h1>Salim <svg viewBox="0 0 20 20" width="1em" height="1em" style="vertical-align:-.12em" fill="none" stroke="currentColor"><circle cx="10" cy="10" r="9"/><circle cx="10" cy="7" r="3.3"/><path d="M4 16q1-11 12 0"/></svg> Mohamed</h1>
+      </header>
+
+        <nav>
+            <a href="#index" data-view="m8index">Home</a>
+            <a href="#topics" data-view="m8topics">Topics</a>
+            <a href="#gallery" data-view="m8gallery">Gallery</a>
+            <a aria-disabled="true" title="This service was not archived" style="opacity:.55">Order</a>
+            <a aria-disabled="true" title="This service was not archived" style="opacity:.55">Collection</a>
+        </nav>
+        <main>
+          <section>
+
+        <h2>Topics</h2>
+
+
+        <article id="webDevelopmentConcepts">
+                <h3>Web Servers</h3>
+
+                <p>
+                    A <strong>designated home page</strong> is the default page that a user sees whenever they access the root <strong>URL</strong>, like www.oregonstate.edu. Different servers and languages may use different synonyms for it like default,
+                    index, etc., as well as different file types like <strong>.html</strong>, <strong>.js</strong>, etc.
+                </p>
+
+                <p>
+                    When you use the browser's <strong>Web Dev/Inspector Network tab</strong>, you can see the browser making requests to the server it is trying to contact. You can also see resources like the HTML, CSS, .ico and .js files, and the server's
+                    response status to each request. You can also see the details like the <strong>GET</strong> request method, the IP of the server and various <strong>headers</strong> with additional information about the response. When viewing from
+                    the web server, it adds a favicon.ico for the Oregon State logo and separate .js files. There is also latency, with the timeline showing when everything loaded, unlike the local file, which loads instantly. When viewing locally it
+                    directly accesses the file; there are no requests or posts to the server itself like there would be if being viewed from the web server.
+                </p>
+
+                <p>
+                    The <strong>favicon.ico</strong> returns a <strong>status 200</strong> because the server can find the file and serve it to the user correctly. The <strong>main.css</strong> and the <strong>main.js</strong> have a <strong>status 404</strong>
+                    or <strong>400</strong> because the files do not exist in the path the server expected them to.
+                </p>
+
+                <p>
+                    My web server URL is https://web.engr.oregonstate.edu/~mohamsal/a1-mohamsal/. The <strong>scheme</strong> is the protocol to access the web server, in this case, <strong>https</strong>. The subdomain is <strong>web</strong>, which
+                    is the web service that the engineering program provides. The host domain is <strong>engr.oregonstate.edu</strong>, which is the engineering department at Oregon State. The resource path begins with <strong>~mohamsal</strong>, which
+                    is my specific directory, followed by <strong>a1-mohamsal</strong> for the folder where the assignment is stored, and lastly, it points to the designated home page, <strong>index.html</strong>.
+                </p>
+
+            </article>
+
+            <article id="frontendDesign">
+                <h3>Frontend Design</h3>
+
+                <p>
+                    Frontend design focuses on <strong>user interface (UI)</strong> and <strong>user experience (UX)</strong>. It ensures that the site is easy to navigate and visually engaging. A good frontend design includes the use of consistent
+                    colors, readable fonts, and intuitive navigation, which helps users complete their tasks efficiently and enjoyably.
+                </p>
+
+                <dl>
+                    <dt>Effective</dt>
+                    <dd>Making sure users can meet their goals and complete their tasks.</dd>
+                    <dt>Efficient</dt>
+                    <dd>Making sure users can complete their tasks with the least number of steps.</dd>
+                    <dt>Enjoyable or Engaging</dt>
+                    <dd>Making sure it fits the unique needs of the target audience and leaves them wanting to come back again.</dd>
+                    <dt>Easy to Learn or Navigate</dt>
+                    <dd>Making sure the site is intuitive for new users to understand and navigate.</dd>
+                    <dt>Error-free or Error-tolerant</dt>
+                    <dd>Minimize user errors and provide clear and easy ways to fix issues.</dd>
+                </dl>
+
+                <p>
+                    The <strong>header</strong> defines the top of the webpage, the <strong>nav</strong> contains navigation links, and the <strong>main</strong> holds the primary content. Inside the main, <strong>section</strong> groups related content,
+                    <strong>article</strong> focuses on individual topics, and the <strong>footer</strong> contains additional information like contact details and legal disclaimers.
+                </p>
+
+                <ol>
+                    <li>Anchors link to <strong>external content</strong> using a full URL, like <strong>http://example.com</strong>.</li>
+                    <li>Anchors link to <strong>internal content</strong> using an <strong>ID attribute</strong> on the same page, like <strong>#section1</strong>.</li>
+                    <li>Anchors link from <strong>page-to-page</strong> using a <strong>relative path</strong>, like <strong>contact.html</strong>.</li>
+                </ol>
+            </article>
+
+
+            <article id="optimizeImages">
+                <h3>Optimizing Images</h3>
+                <p>
+                    The 6 major image optimizing specifications are descriptive file name, small file size, exact dimensions, correct file format, reduced resolution and color mode.
+
+                    Descriptive file name is important for <strong>search engine optimization (SEO)</strong> and should include who, what, when, and where as much as possible. For example, a picture of a German Shepherd puppy playing with a ball needs to have a file name like this: <strong>german-shepherd-puppy-ball.jpg</strong>.
+
+                    small file size is important because it helps reduce load times. High resolution images should only be served to high resolution devices. This is typically done using the <strong>srcset=""</strong> and <strong>sizes=""</strong> attributes.
+
+                    Exact dimensions is important because sometimes you might end up causing slow loading. For example, serving an image 8000px wide when it will only fit in a 600px wide block will load very slowly.
+
+                    Correct file format is important because it helps with the quality of the image. Common file formats include <strong>.jpg</strong> for photos and <strong>.png</strong> for line art and images with transparent backgrounds.
+
+                    Reduced resolution is important because monitors vary and people will have different <strong>pixels per inch (ppi)</strong>. The typical default is 72ppi. Much higher resolutions are available now, so providing multiple image sizes for each is becoming a standard.
+
+                    Color mode is important because it helps with the quality of the image. <strong>RGB</strong> is used for <strong>.PNG</strong>, <strong>.JPG</strong>, <strong>.SVG</strong>, and <strong>.WebP</strong>, and <strong>Indexed</strong> is used for <strong>.GIF</strong> (and sometimes <strong>PNG</strong>).
+                </p>
+
+                <p>
+                    For <strong>photos</strong>, the appropriate file formats are <strong>JPG</strong> and <strong>WebP</strong>.
+                    For <strong>line-art</strong>, the appropriate file formats are <strong>PNG</strong>, <strong>SVG</strong>, and <strong>GIF</strong>.
+
+                    <strong>JPG</strong> files are used for photos with millions of colors and great detail. They are resized and compressed to reduce web load times, though higher compression reduces quality.
+                    <strong>WebP</strong> files are used for photos, offering small file sizes with good quality. They support transparency with an alpha channel. Higher compression reduces quality.
+                    <strong>PNG</strong> files support true transparency and are ideal for shapes, line art, and solid colors. They can overlay any background without distortion. Typically in RGB color mode, they can also use Index color mode for compression.
+                    <strong>SVG</strong> files are Scalable Vector Graphics, using XML for two-dimensional, interactive, or animated images. They maintain crisp quality at any size.
+                    <strong>GIF</strong> files support 8-bit transparency and animation, ideal for line-art graphics. They use Indexed color mode and are often used for short animations.
+                </p>
+
+            </article>
+
+            <article id="favicons">
+                <h3>Favicons</h3>
+                <p>
+                    Browsers and devices use <strong>favicons</strong> to display a small icon in the browser tab, bookmarks, and home screen. They are small images normally in <strong>.ico</strong> format. Favicons are important for branding and user recognition. They are also used to indicate the site is secure, loading, or has notifications.
+                </p>
+            </article>
+
+            <article id="javascriptConcepts">
+                    <h3>JavaScript Concepts</h3>
+                    <p><strong>Main Data Types:</strong> The six main data types are undefined, null, boolean, number, string, and object</p>
+                    <p><strong>How Objects, Arrays, and JSON are Used:</strong> Objects are used to store key-value pairs. Arrays are objects that hold ordered data and use numbers. JSON stands for JavaScript Object Notation and it is used for data exchange between clients and servers</p>
+            </article>
+        <article>
+          <h3></h3>
+          <p></p>
+        </article>
+
+          </section>
+        </main>
+
+      <footer>
+        <p>&copy; 2025 Salim Mohamed</p>
+      </footer>
+    </body></html>
